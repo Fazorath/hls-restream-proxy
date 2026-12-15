@@ -2,6 +2,9 @@
 
 Stdlib-only Python HLS proxy that injects headers for free live streams. Single file: `hls-proxy.py`.
 
+## Deploy
+- The owner's private live-TV compose stack builds this repo's main checkout as service `hls-proxy`; where it runs and how to redeploy are in the private homelab repo (`runbooks/live-tv.md`), never here (this repo is public).
+
 ## Source hard line
 Allowed sources only: iptv-org/iptv category lists and guide data, free ad-supported TV services (Pluto, Samsung TV Plus and similar), and broadcasters' own official free live streams.
 Not allowed: pirate embed or restream sites, paid channels taken from third-party sites, getting around DRM, or defeating token systems that keep paying customers in.
